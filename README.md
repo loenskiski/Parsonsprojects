@@ -24,14 +24,14 @@ Parsonsprojects/
 Nach dem Hochladen auf GitHub kann der Kurs direkt im Browser geöffnet werden:
 
 ```
-https://liascript.github.io/course/?https://raw.githubusercontent.com/<ORGANISATION>/Parsonsprojects/main/course.md
+https://liascript.github.io/course/?https://raw.githubusercontent.com/Parsonsprojects/main/course.md
 ```
 
 `<ORGANISATION>` durch euren GitHub-Benutzernamen oder Organisationsnamen ersetzen.
 
 ## Mitarbeit (Branches und Review)
 
-1. Repository klonen: `git clone https://github.com/<ORGANISATION>/Parsonsprojects.git`
+1. Repository klonen: `git clone https://github.com/Parsonsprojects.git`
 2. Neuen Branch anlegen: `git switch -c aufgabe/<kurzname>`
 3. Änderungen machen und committen.
 4. Branch hochladen: `git push -u origin aufgabe/<kurzname>`
