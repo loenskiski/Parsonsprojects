@@ -10,6 +10,10 @@ subtitle: Kurze Einheit in 15 Minuten pro Aufgabe
 logo:     TODO Logo-URL
 -->
 
+<!--
+import: https://raw.githubusercontent.com/MichaelMarkert/LiaScript_DragAndDrop_Template/refs/heads/main/README.md
+-->
+
 # Parsons Problems: Scratch und Python
 
 > TODO: Kurzbeschreibung der Einheit, Zielgruppe und Lernziele.
