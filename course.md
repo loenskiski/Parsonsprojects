@@ -1,4 +1,8 @@
 <!--
+import: https://raw.githubusercontent.com/MichaelMarkert/LiaScript_DragAndDrop_Template/refs/heads/main/README.md
+-->
+
+<!--
 author:   TODO Name
 email:    TODO E-Mail
 version:  0.1.0
