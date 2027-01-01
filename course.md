@@ -29,26 +29,6 @@ Bring die Satzteile in die richtige Reihenfolge:
 
 ## Teil 2: Scratch
 
-### Aufgabe S1: Begrüßung starten
-
-Das Sprite begrüßt die Spielerin oder den Spieler und bewegt sich danach. Bringe die Blöcke in die richtige Reihenfolge.
-
-<!-- data-randomize="true" -->
-
-@KachelfolgeN(`[->[(wenn grüne Flagge angeklickt)]][->[(gehe zu x: 0 y: 0)]][->[(sage Hallo! für 2 Sekunden)]][->[(bewege 10 Schritte)]]`)
-
-Vergleich mit dem Scratch-Block-Format:
-
-```
-[Sprite Katze]
-costumes: katze-a, katze-b*
-
-wenn grüne Flagge angeklickt
-gehe zu x: (0) y: (0)
-sage [Hallo!] für (2) Sekunden
-bewege (10) Schritte
-```
-
 ## Teil 3: Python
 
 ### Aufgabe P1: Gerade oder ungerade
@@ -59,17 +39,6 @@ Das Programm fragt eine Zahl ab und sagt, ob sie gerade oder ungerade ist. Bring
 
 @KachelfolgeN(`[->[(num = input("Zahl eingeben: "))]][->[(mod = num % 2)]][->[(if mod > 0:)]][->[(print("Ungerade Zahl."))]][->[(else:)]][->[(print("Gerade Zahl."))]]`)
 
-Nach dem Lösen kannst du das Programm ausführen:
-
-``` python
-num = 7
-mod = num % 2
-if mod > 0:
-    print("Ungerade Zahl.")
-else:
-    print("Gerade Zahl.")
-```
-@Pyodide.eval
 
 ### Aufgabe P2: Größte Zahl finden
 
@@ -79,16 +48,5 @@ Das Programm sucht die größte Zahl in einer Liste. Bringe die Zeilen in die ri
 
 @KachelfolgeN(`[->[(zahlen = [4, 9, 2])]][->[(groesste = 0)]][->[(for z in zahlen:)]][->[(if z > groesste:)]][->[(groesste = z)]][->[(print("Groesste Zahl:", groesste))]]`)
 
-Prüfe danach die Lösung:
-
-``` python
-zahlen = [4, 9, 2]
-groesste = 0
-for z in zahlen:
-    if z > groesste:
-        groesste = z
-print("Groesste Zahl:", groesste)
-```
-@Pyodide.eval
 
 
