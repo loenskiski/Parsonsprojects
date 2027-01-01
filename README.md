@@ -40,3 +40,5 @@ Pyodide für Python <https://liascript.github.io/blog/pyodide-python-in-liascrip
 
 DragAndDrop <https://liascript.github.io/blog/drag-and-drop-quizzes-in-liascript/>
 
+Lückentext <https://liascript.github.io/blog/lia-kachel-tile-quizzes-in-liascript/>
+
