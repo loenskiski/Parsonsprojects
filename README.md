@@ -15,7 +15,7 @@ Parsonsprojects/
 Nach dem Hochladen auf GitHub kann der Kurs direkt im Browser geöffnet werden:
 
 ```
-<https://liascript.github.io/course/?https://raw.githubusercontent.com/loenskiski/Parsonsprojects/main/course.md#1>
+https://liascript.github.io/course/?https://raw.githubusercontent.com/loenskiski/Parsonsprojects/main/course.md#1
 ```
 
 ## Mitarbeit (Branches und Review)
