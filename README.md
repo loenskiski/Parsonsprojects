@@ -38,7 +38,5 @@ Scratch <https://github.com/LiaTemplates/ScratchBlocks>
 
 Pyodide für Python <https://liascript.github.io/blog/pyodide-python-in-liascript/>
 
-DragAndDrop <https://liascript.github.io/blog/drag-and-drop-quizzes-in-liascript/>
-
 Lückentext <https://liascript.github.io/blog/lia-kachel-tile-quizzes-in-liascript/>
 
