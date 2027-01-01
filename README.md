@@ -29,7 +29,8 @@ Direkte Commits auf `main` sind nicht vorgesehen.
 
 ## Liascript
 Anleitung für verwendung von LiaScript
-<https://liascript.github.io/course/?https://raw.githubusercontent.com/LiaScript/docs/master/README.md>
+
+<https://liascript.github.io/course/?https://raw.githubusercontent.com/LiaScript/docs/master/README.md#1>
 
 ## Templates
 
