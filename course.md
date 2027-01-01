@@ -1,13 +1,11 @@
 <!--
-author:   TODO Name
-email:    TODO E-Mail
+author:   Leona
 version:  0.1.0
 language: de
 narrator: Deutsch Female
 
 title:    Parsons Problems: Scratch und Python
 subtitle: Kurze Einheit in 15 Minuten pro Aufgabe
-logo:     TODO Logo-URL
 -->
 
 <!--
@@ -23,9 +21,8 @@ import: https://raw.githubusercontent.com/MichaelMarkert/LiaScript_DragAndDrop_T
 - TODO Lernziel 1
 - TODO Lernziel 2
 
-## Teil 1: Scratch
+## Teil 1: Einführung
 
-@include(scratch/README.md)
 
 ## Teil 2: Python
 
