@@ -1,17 +1,13 @@
 # Parsonsprojects
 
-Kleine Einheit mit Parsons Problems in LiaScript. Jede Aufgabe dauert ca. 15 Minuten insgesamt und besteht aus zwei Blöcken:
-
-- `scratch/`: Block in Scratch
-- `python/`: Block in Python
+Kleine Einheit mit Parsons Problems in LiaScript.
 
 ## Struktur
 
 ```
 Parsonsprojects/
 ├── README.md                  # diese Datei
-├── course.md                  # Kursdatei (LiaScript), Einstiegspunkt
-├── scratch/                   # Kapitel und Aufgaben für Scratch
+├── course.md                  # Kursdatei (LiaScript), Einstiegspunt
 ├── python/                    # Kapitel und Aufgaben für Python
 
 ```
