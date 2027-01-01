@@ -13,10 +13,7 @@ Parsonsprojects/
 ├── course.md                  # Kursdatei (LiaScript), Einstiegspunkt
 ├── scratch/                   # Kapitel und Aufgaben für Scratch
 ├── python/                    # Kapitel und Aufgaben für Python
-├── .claude/skills/parsons-course/
-│   └── SKILL.md               # Konventionen für Claude Code (wird noch ausgearbeitet)
-└── .github/
-    └── pull_request_template.md
+
 ```
 
 ## Kursansicht
@@ -24,7 +21,7 @@ Parsonsprojects/
 Nach dem Hochladen auf GitHub kann der Kurs direkt im Browser geöffnet werden:
 
 ```
-https://liascript.github.io/course/?https://raw.githubusercontent.com/UHH/Parsonsprojects/main/course.md
+https://liascript.github.io/course/?https://raw.githubusercontent.com/loenskiski/Parsonsprojects/main/course.md#1
 ```
 
 ## Mitarbeit (Branches und Review)
