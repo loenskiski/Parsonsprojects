@@ -10,6 +10,7 @@ subtitle: Kurze Einheit in 15 Minuten pro Aufgabe
 import: https://raw.githubusercontent.com/MichaelMarkert/LiaScript_DragAndDrop_Template/refs/heads/main/README.md
 import: https://raw.githubusercontent.com/LiaTemplates/Pyodide/master/README.md
 import: https://raw.githubusercontent.com/LiaTemplates/ScratchBlocks/0.4.0/README.md
+import: https://raw.githubusercontent.com/MINT-the-GAP/lia-Kachel/main/README.md
 -->
 
 # Parsons Problems: Scratch und Python
