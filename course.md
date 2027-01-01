@@ -24,6 +24,24 @@ import: https://raw.githubusercontent.com/MINT-the-GAP/lia-Kachel/main/README.md
 
 ## Teil 1: Einführung
 
+Bringe die Schritte eines morgens in die richtige Reihenfolge
+
+| Step | Event |
+|---|---|
+| 1 | Aufstehen |
+| 2 | Kaffee kochen |
+| 3 | Zähne putzen |
+| 4 | Duschen |
+| 5 | Anziehen |
+| 6 | Frühstücken |
+
+@dragdroporder(@uid, 5|3|6|1|4|2, 1|2|3|4|5|6)
+
+
+Bring die Satzteile in die richtige Reihenfolge:
+
+@KachelfolgeN(`[->[(Gestern)]][->[(habe)]][->[(ich)]][->[(gelernt)]]`)
+
 ## Teil 2: Scratch
 
 ## Teil 3: Python
