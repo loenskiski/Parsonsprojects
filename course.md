@@ -24,6 +24,7 @@ import: https://raw.githubusercontent.com/MINT-the-GAP/lia-Kachel/main/README.md
 ## Teil 1: Einführung
 
 Bring die Satzteile in die richtige Reihenfolge:
+<!-- data-randomize="true" -->
 
 @KachelfolgeN(`[->[(Gestern)]][->[(habe)]][->[(ich)]][->[(gelernt)]]`)
 
