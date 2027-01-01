@@ -6,10 +6,8 @@ Kleine Einheit mit Parsons Problems in LiaScript.
 
 ```
 Parsonsprojects/
-├── README.md                  # diese Datei
+├── README.md                  # Anleitung zum Bearbeiten der course.md
 ├── course.md                  # Kursdatei (LiaScript), Einstiegspunt
-├── python/                    # Kapitel und Aufgaben für Python
-
 ```
 
 ## Kursansicht
@@ -17,16 +15,25 @@ Parsonsprojects/
 Nach dem Hochladen auf GitHub kann der Kurs direkt im Browser geöffnet werden:
 
 ```
-https://liascript.github.io/course/?https://raw.githubusercontent.com/loenskiski/Parsonsprojects/main/course.md#1
+<https://liascript.github.io/course/?https://raw.githubusercontent.com/loenskiski/Parsonsprojects/main/course.md#1>
 ```
 
 ## Mitarbeit (Branches und Review)
 
-1. Repository klonen: `git clone https://github.com/Parsonsprojects.git`
-2. Neuen Branch anlegen: `git switch -c aufgabe/<kurzname>`
-3. Änderungen machen und committen.
-4. Branch hochladen: `git push -u origin aufgabe/<kurzname>`
-5. Pull Request auf GitHub öffnen. Mindestens eine andere Person schaut drüber, bevor gemergt wird.
-6. Nach dem Merge den Branch löschen und lokal `main` aktualisieren: `git switch main && git pull`
+Wir arbeiten in Git und nicht im LiaScript Live editor.
+
+Bitte mit eigenen Branches arbeiten und änderungen auf main pushen. 
+Aktuelle Einstellung ist, das eine Person diese reviewen muss.
 
 Direkte Commits auf `main` sind nicht vorgesehen.
+
+## Liascript
+Anleitung für verwendung von LiaScript
+<https://liascript.github.io/course/?https://raw.githubusercontent.com/LiaScript/docs/master/README.md>
+
+## Templates
+
+Scratch <https://github.com/LiaTemplates/ScratchBlocks>
+Pyodide für Python <https://liascript.github.io/blog/pyodide-python-in-liascript/>
+DragAndDrop <https://liascript.github.io/blog/drag-and-drop-quizzes-in-liascript/>
+
